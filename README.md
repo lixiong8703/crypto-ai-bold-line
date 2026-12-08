@@ -17,8 +17,7 @@ One line. One bold prediction for crypto and AI in 2027.
 
 20 candidates went through an elimination tournament judged in the published
 brief's criterion order (bold one-line prediction → concrete outcome →
-surprising → one sharp statement → plausible inside 2027). Full record in
-[`candidates.md`](../candidates.md).
+surprising → one sharp statement → plausible inside 2027). Full 20-candidate record is kept in the author's working notes (`candidates.md`, not shipped in this repo).
 
 - **Round 2** cut 10 candidates whose mechanism was vague or a trend extrapolation.
 - **Round 3** cut the "$100k Bitcoin" line: Standard Chartered already has a
